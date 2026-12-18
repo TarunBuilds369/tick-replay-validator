@@ -1,0 +1,49 @@
+{
+  "verdict": "BREACH",
+  "breach": {
+    "rule": "TRAILING_DRAWDOWN",
+    "timestamp": "2026-12-14T14:32:27.750000+00:00",
+    "trigger": "tick NQ 21497.50",
+    "equity": 49895.9,
+    "threshold": 49895.9,
+    "peak_equity": 52395.9,
+    "day_start_equity": 50000.0,
+    "daily_pnl": -104.1,
+    "open_positions": {
+      "NQ": {
+        "qty": 2,
+        "avg_price": 21500.0
+      }
+    }
+  },
+  "stats": {
+    "ticks_processed": 1183,
+    "fills_processed": 1,
+    "window_start": "2026-12-14T14:30:00+00:00",
+    "window_end": "2026-12-14T14:32:27.750000+00:00",
+    "final_equity": 49895.9,
+    "peak_equity": 52395.9,
+    "peak_ts": "2026-12-14T14:31:09.750000+00:00",
+    "realized_pnl": -4.1,
+    "unrealized_pnl": -100.0,
+    "open_positions": {
+      "NQ": {
+        "qty": 2,
+        "avg_price": 21500.0
+      }
+    }
+  },
+  "config": {
+    "starting_balance": 50000,
+    "trailing_max_drawdown": 2500,
+    "daily_loss_limit": 1000,
+    "commission_per_side": 2.05,
+    "point_values": {
+      "NQ": 20,
+      "MNQ": 2,
+      "ES": 50,
+      "MES": 5,
+      "YM": 5
+    }
+  }
+}

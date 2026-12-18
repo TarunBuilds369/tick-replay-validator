@@ -1,0 +1,7 @@
+{
+  "starting_balance": 50000,
+  "trailing_max_drawdown": 2500,
+  "daily_loss_limit": 1000,
+  "commission_per_side": 2.05,
+  "point_values": { "NQ": 20, "MNQ": 2, "ES": 50, "MES": 5, "YM": 5 }
+}
